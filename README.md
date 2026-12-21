@@ -39,7 +39,6 @@ The dataset file is already included in this repository, so you can use it direc
 - **Records:** 8,523 rows
 - **Columns:** 13
 - **Source:** Shared via Google Drive
-- **Original link:** _[add your Google Drive link here, if you have it]_
 
 ---
 
@@ -125,9 +124,9 @@ A **Filter Panel** with slicers lets the user filter the whole dashboard by:
 
 ```
 📦 Blinkit-Grocery-Excel-Dashboard
- ┣ 📄 Blinkit_Grocery_Excel_Project.xlsx   # Excel workbook (data, pivot tables, dashboard)
- ┣ 📄 <dataset file>                        # Dataset used in the project
- ┣ 🖼 dashboard.png                         # Dashboard screenshot
+ ┣ 📄 Blinkit Grocery Excel Project.xlsx    # Excel workbook (data, pivot tables, dashboard)
+ ┣ 📄 Blinkit Grocery (Raw Data).xlsx       # Dataset used in the project
+ ┣ 🖼 Dashboard.png                          # Dashboard screenshot
  ┗ 📄 README.md
 ```
 
@@ -145,12 +144,6 @@ The workbook has three sheets:
 2. Open `Blinkit_Grocery_Excel_Project.xlsx` in **Microsoft Excel** (2016 or later recommended; the funnel chart needs Excel 2019 / Microsoft 365).
 3. Go to the **Dashboard** sheet.
 4. Use the slicers in the **Filter Panel** to explore the data interactively.
-
----
-
-## 🙌 Acknowledgements
-
-Thanks to the person who shared the dataset through Google Drive.
 
 ---
 
