@@ -124,6 +124,7 @@ A **Filter Panel** with slicers lets the user filter the whole dashboard by:
 
 ```
 📦 Blinkit-Grocery-Excel-Dashboard
+ ┣ 📄 Images Used                           # Images used in this Dashboard
  ┣ 📄 Blinkit Grocery Excel Project.xlsx    # Excel workbook (data, pivot tables, dashboard)
  ┣ 📄 Blinkit Grocery (Raw Data).xlsx       # Dataset used in the project
  ┣ 🖼 Dashboard.png                          # Dashboard screenshot
